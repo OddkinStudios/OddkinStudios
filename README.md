@@ -1,39 +1,31 @@
-# Welcome to CodeQuacken
+# Welcome to CodeQuacken 🦆
 
-### Enterprise IT Support | Windows Administration | PowerShell Automation
+**IT Professional | Aspiring Software Engineer | Independent Creator**
 
-I'm an IT professional with over **7 years of experience** supporting 500+ users across enterprise and manufacturing environments.
+I'm an IT professional with over seven years of experience supporting 500+ users across enterprise and manufacturing environments, solving technical problems, and helping people work more effectively.
 
-My background combines advanced technical troubleshooting, Microsoft identity and account administration, endpoint deployment, employee support, and collaboration with infrastructure teams.
+I'm expanding my experience beyond traditional IT operations into software engineering, creative development, automation, and independent digital product creation.
 
-I enjoy solving complex problems, helping people work more effectively, mentoring technicians, and developing tools that make IT operations more efficient.
+I believe the best way to learn is to build something meaningful, understand how it works, and continuously improve it.
 
-This GitHub documents my hands-on projects, technical learning, and progression toward systems administration, infrastructure, and IT automation.
+## What I Do
 
-## Technical Skills
+- **IT Operations:** Enterprise troubleshooting, endpoint management, Windows administration, and identity management.
+- **Technical Documentation:** Case studies, troubleshooting methodologies, technical guides, and hands-on lab documentation.
+- **Software Development:** PowerShell automation, utility applications, and practical software solutions.
+- **Creative Development:** Exploring independent games, interactive learning experiences, and experimental projects.
 
-**Enterprise IT Support**
-- Tier 2/3 troubleshooting and escalations
-- Ticket resolution, SOPs, and technical documentation
-- Employee onboarding, offboarding, and access support
-- Hardware deployment, inventory, and equipment refreshes
+## CodeQuacken Digital
 
-**Microsoft & Identity Administration**
-- Active Directory and Microsoft Entra ID
-- Microsoft 365 and Exchange Online
-- User provisioning, licensing, MFA, and permissions
-- Group Policy and Windows Server administration
+CodeQuacken Digital is an independent product initiative in development, focused on creating practical, accessible resources for IT professionals, aspiring developers, and everyday life.
 
-**Endpoint & Infrastructure**
-- Windows 10/11, SCCM, and KACE
-- OS imaging, software deployment, and endpoint compliance
-- Hyper-V virtualization
-- VPN, wireless, print server, and connectivity troubleshooting
+Areas of development include:
 
-**Security & Automation**
-- Endpoint security and malware remediation
-- PowerShell scripting and automation development
-- Identity security and access reviews
+- Professional IT toolkits and technical reference guides
+- Technical interview preparation resources
+- Educational workbooks
+- Documentation templates and productivity tools
+- Independent software applications
 
 ## Featured Projects
 
@@ -41,36 +33,44 @@ This GitHub documents my hands-on projects, technical learning, and progression 
 
 **PowerShell | Windows Forms | JSON**
 
-A desktop application designed to document IT technician workloads and improve operational visibility.
+A desktop application exploring operational visibility, workload documentation, and structured activity tracking.
 
-Current features include a graphical work-entry interface, activity categories, input validation, and local JSON data storage.
-
-*Status: Active development. Automated reminders, dashboard improvements, and reporting are planned.*
+*Status: In development.*
 
 ### [Windows Enterprise Homelab](https://github.com/CodeQuacken/windows-enterprise-homelab)
 
 **Windows Server 2022 | Hyper-V | Networking**
 
-A hands-on enterprise lab for practicing Windows Server administration, Active Directory, networking, and infrastructure troubleshooting.
+A hands-on learning environment for Windows Server administration, virtualization, networking, and enterprise infrastructure, with documented lab exercises and troubleshooting decisions.
 
-The repository includes lab setup documentation and tracks configuration progress.
+*Status: Learning project.*
 
-*Status: Foundation and configuration in progress.*
+## Technical Background
+
+**Enterprise IT**
+
+Windows · Active Directory · Microsoft Entra ID · Microsoft 365 · SCCM · KACE · Hyper-V · Tier 2/3 Support · Technical Documentation
+
+**Development**
+
+PowerShell · Git · JSON · HTML · CSS · JavaScript (Learning)
 
 ## Currently Learning
 
-- Windows Server and Active Directory administration
-- PowerShell scripting and IT automation
-- Microsoft Intune and endpoint management
-- Microsoft Azure and cloud fundamentals
-- Networking and cybersecurity
+- Software engineering fundamentals
+- Application development and user interface design
+- PowerShell automation
+- Technical writing and documentation
+- Independent product development
 
-## Career Direction
+## My Development Philosophy
 
-I'm continuing to develop my skills in enterprise IT operations, systems administration, endpoint management, and infrastructure support.
-
-My goal is to combine years of practical troubleshooting experience with deeper administration and automation expertise.
+- Learn through building.
+- Keep projects manageable.
+- Finish before expanding.
+- Document what works and what doesn't.
+- Create things that serve a genuine purpose.
 
 ---
 
-**CodeQuacken — Learning by building, troubleshooting, and improving.**
+**CodeQuacken — Stay curious. Keep building. Quack responsibly.** 🦆
