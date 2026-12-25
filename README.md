@@ -38,7 +38,7 @@ Areas of development include:
 
 ## Featured Projects
 
-### [IT Operations Transparency Tool](https://github.com/CodeQuacken/IT-Operations-Transparency-Tool)
+### [IT Operations Transparency Tool](https://github.com/OddkinStudios/IT-Operations-Transparency-Tool)
 
 **PowerShell | Windows Forms | JSON**
 
@@ -46,7 +46,7 @@ A desktop application exploring operational visibility, workload documentation, 
 
 *Status: In development.*
 
-### [Windows Enterprise Homelab](https://github.com/CodeQuacken/windows-enterprise-homelab)
+### [Windows Enterprise Homelab](https://github.com/OddkinStudios/windows-enterprise-homelab)
 
 **Windows Server 2022 | Hyper-V | Networking**
 
