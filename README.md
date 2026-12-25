@@ -1,10 +1,16 @@
-# Welcome to CodeQuacken 🦆
+# Welcome to Oddkin Studios
+
+<div align="center">
+  <img src="assets/oddkin-studios-echo.png" alt="Oddkin Studios — Echo, the Oddkin Wanderer. Different minds. Different worlds." width="420">
+</div>
+
+*Different minds. Different worlds.*
 
 **IT Professional | Aspiring Software Engineer | Independent Creator**
 
 I'm an IT professional with over seven years of experience supporting 500+ users across enterprise and manufacturing environments, solving technical problems, and helping people work more effectively.
 
-I'm expanding my experience beyond traditional IT operations into software engineering, creative development, automation, and independent digital product creation.
+I'm building on my enterprise IT experience through software engineering, architecture fundamentals, automation, game development, and independent digital product creation.
 
 I believe the best way to learn is to build something meaningful, understand how it works, and continuously improve it.
 
@@ -15,9 +21,11 @@ I believe the best way to learn is to build something meaningful, understand how
 - **Software Development:** PowerShell automation, utility applications, and practical software solutions.
 - **Creative Development:** Exploring independent games, interactive learning experiences, and experimental projects.
 
-## CodeQuacken Digital
+## Oddkin Studios
 
-CodeQuacken Digital is an independent product initiative in development, focused on creating practical, accessible resources for IT professionals, aspiring developers, and everyday life.
+Oddkin Studios is my independent creative initiative in development. I believe different ways of thinking can inspire new worlds, useful software, and meaningful tools.
+
+Meet **Echo, the Oddkin Wanderer** — a little traveler whose curiosity and guiding star symbolize exploration, individuality, and imagination.
 
 Areas of development include:
 
@@ -26,6 +34,7 @@ Areas of development include:
 - Educational workbooks
 - Documentation templates and productivity tools
 - Independent software applications
+- Original independent games and interactive experiences
 
 ## Featured Projects
 
@@ -73,4 +82,4 @@ PowerShell · Git · JSON · HTML · CSS · JavaScript (Learning)
 
 ---
 
-**CodeQuacken — Stay curious. Keep building. Quack responsibly.** 🦆
+**Oddkin Studios — Different minds. Different worlds.**
